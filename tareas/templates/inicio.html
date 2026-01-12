@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de tareas</title>
+</head>
+<body>
+    <h1>Tareas</h1>
+
+    <ul>
+        {% for tarea in tareas %}
+            <li>
+                {{ tarea.titulo }} -
+                {% if tarea.completada %}
+                    Completada
+                {% else %}
+                    Pendiente
+                {% endif %}
+            </li>
+        {% empty %}
+            <li>No hay tareas</li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
